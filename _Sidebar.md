@@ -1,6 +1,7 @@
 ### Easy
 * [Tutorial](https://github.com/BetterGUI-MC/BetterGUI/wiki/Basic-tutorial)
 * [Command & Permission](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-&-Permission)
+* [Varaibles](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variables)
 ***
 ### Normal
 * Properties
