@@ -3,6 +3,7 @@
 * [Command & Permission](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-&-Permission)
 * [Config & Message](https://github.com/BetterGUI-MC/BetterGUI/wiki/Config-&-Message)
 * [Varaibles](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variables)
+* [FAQs](https://github.com/BetterGUI-MC/BetterGUI/wiki/FAQs)
 ***
 ### Normal
 * [Command Types](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-Types)
