@@ -5,6 +5,8 @@
 * [Varaibles](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variables)
 ***
 ### Normal
+* [Command Types](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-Types)
+* [Requirement Types](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types)
 * Property
   * [Item Properties](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Properties)
   * [Icon Properties](https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon-Properties)
@@ -16,4 +18,5 @@
 * Menu Type
   * [Dummy Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Dummy-Menu)
   * [Simple Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Simple-Menu)
+* [Working with items.yml](https://github.com/BetterGUI-MC/BetterGUI/wiki/Working-with-items.yml)
 ***
