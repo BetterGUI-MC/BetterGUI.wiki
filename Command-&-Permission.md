@@ -3,5 +3,6 @@
 | `addons` | bettergui.addons | Get the loaded addons |
 | `items` | bettergui.items | Open the inventory that contains all items from items.yml |
 | `openmenu <filename.yml>` | bettergui.openmenu | Open the specific menu |
-| `reloadmenu` | bettergui.reload | Reload the plugin |
+| `reloadmenu` | bettergui.reload | Reload all menus |
+| `reloadplugin` | bettergui.reload | Reload the plugin |
 | | bettergui.\<filename\>.yml | The permission that is required to open the menu |
