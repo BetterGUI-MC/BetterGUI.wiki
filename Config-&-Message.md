@@ -1,7 +1,5 @@
 ### config.yml
 ```
-# Whether The plugin uses the hover feature (for Item Requirement Message)
-use-hover-event: true
 # The default type when loading menus from the "menu" folder
 default-menu-type: simple
 # The default type when loading icons from the "menu" folder
