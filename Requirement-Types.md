@@ -74,14 +74,14 @@ level:
   * There are two methods of checking required items:
     * Old: The plugin will convert the icon to the final item and check that item with the player's inventory
     * New: The plugin will look through the player's inventory. For each item, The plugin first check the material, then get all item properties and check each of them with the item, and finally check the amount.
-  * You can enable the new method by adding `:true` after the value (Ex: `stone:true`, which `stone` is an icon from items.yml)
+  * You can enable the new method by adding `:false` after the value (Ex: `stone:false`, which `stone` is an icon from items.yml)
 * **Examples**
 ***
 ```
 item: "stone"
 ```
 ```
-item: "stone:true"
+item: "stone:false"
 ```
 ```
 item:
