@@ -5,3 +5,5 @@
 * Is a Dummy Menu
 * Can be opened by using `/items`
 * All the icons in this file are Dummy Icons.
+## Usage
+* Similar setting as other menus
