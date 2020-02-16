@@ -35,7 +35,7 @@ level:
   * You can not use `"string1" == "string2"` to compare 2 strings. You have to use `STREQ("string1", "string2")` instead
 * **Examples**
 ***
-Compare world
+Check if the player's world is "world"
 ```
 condition: "STREQ("{world}", "world")"
 ```
