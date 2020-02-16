@@ -5,8 +5,8 @@
 | `player: <command>` | Execute the command as the player <br> _This is the default command_ <br> Don't need to have the prefix `player:` | `<command>` <br> the command to be executed | `player: spawn` <br> or `spawn` |
 | `delay: <time>` | Delay the execution <br> Support expressions | `<time>`: The time in ticks | `delay: 60` |
 | `condition: <expression>` | Check if the player meet the condition <br> If not, stop the execution | `<expression>`<br> the condition | `condition: {level} > 10`
-| `give: <item>` | Give the item to the player | `<item>` <br> The icon in `items.yml`, <br> or the format `<material>` <br> or `<material>,<amount>` | `give: test` <br> `give: DIAMOND_SWORD` <br> `give: STONE, 10`
-| `open: <name>.yml` <br> `open-menu: <name>.yml`| Open a menu | `<name>` <br> the name of the menu | `open: example.yml`
+| `give: <item>` | Give the item to the player | `<item>` <br> The icon in `items.yml`, <br> or the format `<material>` <br> or `<material>,<amount>` | `give: test` <br> <br> `give: DIAMOND_SWORD` <br> <br> `give: STONE, 10`
+| `open: <name>.yml` <br> <br> `open-menu: <name>.yml`| Open a menu | `<name>` <br> the name of the menu | `open: example.yml`
 | `back-menu` | Return to the previous menu |  | `back-menu` |
 | `tell: <message>` | Send a message to the player | `<message>` <br> the message to be sent | `tell: &cHello` |
 | `broadcast: <message>` | Broadcast a message to all online players | `<message>` <br> the message to be sent | `broadcast: &aHello World` |
