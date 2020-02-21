@@ -1,7 +1,7 @@
 > This is used to specify the requirements of the icons
 ## Usage
 * **Simple**
-```
+```yaml
 <keyword>: <value>
 ```
 * **Advanced**
@@ -17,7 +17,7 @@
 * **Note**
   * In some requirement types, If the value type is `String` or `List Of String`, you can use expressions and/or variables on it, as long as it returns the appropriate final value.
 * **Example**: Check if the level is higher. If not, send message. Otherwise, don't take it.
-```
+```yaml
 level:
   value: 50
   command:
@@ -36,11 +36,11 @@ level:
 * **Examples**
 ***
 Check if the player's world is "world"
-```
+```yaml
 condition: "STREQ("{world}", "world")"
 ```
 Check if the money is higher than 100. If not, send the fail message
-```
+```yaml
 condition:
   value: "{money} > 100"
   command:
@@ -55,10 +55,10 @@ condition:
 * **Default Take**: `true`
 * **Examples**
 ***
-```
+```yaml
 level: 50
 ```
-```
+```yaml
 level:
   value: "100 * {money}"
   take: false
@@ -77,13 +77,13 @@ level:
   * You can enable the new method by adding `:false` after the value (Ex: `stone:false`, which `stone` is an icon from items.yml)
 * **Examples**
 ***
-```
+```yaml
 item: "stone"
 ```
-```
+```yaml
 item: "stone:false"
 ```
-```
+```yaml
 item:
   value: 
   - "stone:true"
@@ -102,10 +102,10 @@ item:
   * Ex: `-my.negated.permission`
 * **Examples**
 ***
-```
+```yaml
 permission: "my.permission"
 ```
-```
+```yaml
 permission:
 - "my.permission1"
 - "-my.permission.i.should.not.have"
