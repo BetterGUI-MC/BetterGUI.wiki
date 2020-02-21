@@ -1,14 +1,14 @@
 ## Info
 * _Item Properties_ are properties that indicate the settings of the item that its icon presents.
 * It follows this format:
-```
+```yaml
 <icon>:
   <keyword_1>: <value1>
   <keyword_2>: <value2>
   ...
 ```
 ## Example
-```
+```yaml
 test-damage:
   position-x: 5 # This is an icon property, we will talk about it later
   id: diamond_sword # This indicates the material
@@ -31,7 +31,7 @@ test-damage:
 * **Value Type**: `Integer` or `String` (Variables and Expressions allowed)
 * **Final Value**: `Integer`
 * **Example**
-```
+```yaml
 amount: 50
 amount: "2 * 9 + 1"
 ```
@@ -48,8 +48,8 @@ amount: "2 * 9 + 1"
 * **Keyword**: `lore`
 * **Value Type**: `List Of String` (Variables allowed)
 * **Final Value**: `List Of String`
-* **Example**: 
-```
+* **Example**
+```yaml
 lore: 
 - "Hello"
 - "&cMy name is Banana"
@@ -63,8 +63,8 @@ lore:
 * **Note**
   * The value follows the format: `<enchantment>` or `<enchantment>, <level>`
   * List of Enchantment: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html
-* **Example**: 
-```
+* **Example**
+```yaml
 enchant:
 - "UNBREAKING"
 - "DAMAGE_ALL, 4"
@@ -77,8 +77,8 @@ enchant:
 * **Final Value**: `List Of Item Flags`
 * **Note**
   * List of Item Flags: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html
-* **Example**: 
-```
+* **Example**
+```yaml
 flag:
 - HIDE_ENCHANTS
 - HIDE_ATTRIBUTES
@@ -92,8 +92,8 @@ flag:
 * **Note**
   * `0` means it's not damaged
   * The higher the value is, The lower the damage bar will be
-* **Example**: 
-```
+* **Example**
+```yaml
 damage: 10
 damage: "2 * 6 + 21"
 ```
