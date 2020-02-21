@@ -5,7 +5,7 @@
 <keyword>: <value>
 ```
 * **Advanced**
-```
+```yaml
 <keyword>:
   value: <value>
   command: # Execute when the player didn't meet the requirement
