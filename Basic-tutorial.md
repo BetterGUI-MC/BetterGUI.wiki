@@ -25,7 +25,7 @@ menu-settings:
   command: menu
 
 # Icons
-test-list:
+test-list: # This is a List Icon, We will talk about it later
   position-x: 1
   type: list
   child:
@@ -52,14 +52,14 @@ test-list:
       - '&eYour Money: &f{money_formatted}'
       id: diamond
 
-random:
+random: # This is a Simple Icon, We will talk about it later
   id: clock
   name: '&dRandom'
   position-x: 4
   lore:
   - 'Number: {random_2:3}'
 
-test-damage:
+test-damage: # This is a Simple Icon, We will talk about it later
   position-x: 5
   id: diamond_sword
   name: '&cJust A Sword (Old)'
