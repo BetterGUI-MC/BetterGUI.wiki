@@ -16,7 +16,7 @@
 7. Done
 
 * Example of a menu
-```
+```yaml
 # Menu settings
 menu-settings:
   rows: 1
