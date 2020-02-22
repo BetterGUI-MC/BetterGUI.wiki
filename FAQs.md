@@ -1,2 +1,2 @@
 **Q: Why does it look like Chest Commands?** <br>
-_A: Before starting this plugin, I also made a fork for Chest Commands called "Chest Commands GUI - Forked". Due to some frustrating problems while working with it, I decided to shut it down and make my own. I keep the old style because it's the simplest one and many people has used it for years._
+_A: Before starting this plugin, I also made a fork for Chest Commands called "Chest Commands GUI - Forked". Due to some frustrating problems while working with it, I decided to shut it down and make my own. I keep the old style because it's the simplest one and many people have used it for years._
