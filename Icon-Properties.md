@@ -10,6 +10,15 @@
 * Depend on the icon's type, It may support this properties or not
 * Each property follows its own value settings, we will need to look further to understand it.
 ## Built-in Properties
+### Close On Click
+> Whether the menu will be closed when the icon is clicked
+* **Keyword**: `close-on-click`
+* **Value Type**: `true/false`
+* **Example**
+```yaml
+close-on-click: true
+```
+***
 ### Cooldown
 > Slow down the click spam, give the player time to break
 * **Keyword**: `cooldown`
@@ -66,4 +75,119 @@ variable:
 variable:
   server: "yourserver.com"
   ip: "123.213.112.221"
+```
+***
+### View Requirement
+> Create view requirements. If the player meet the requirements, he will see the icon
+* **Keyword**: `view-requirement`
+* **Format**
+```yaml
+view-requirement:
+  <requirement1>
+  <requirement2>
+  <requriement3>
+  <requirement4>
+  ...
+```
+* **Note**
+  * How to create requirements: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types
+* **Example**
+```yaml
+# View the icon if the level is higher than 50 and the player have an item named "stone" (from items.yml)
+view-requirement:
+  level:
+    value: 50
+    command:
+    - "tell: &cWork harder"
+    take: false
+  item: "stone"
+```
+***
+### Click Requirement
+> Requirements when clicking
+* **Keyword**: `click-requirement`
+* **Format**
+```yaml
+click-requirement:
+  <clicktype1>:
+    <requirement1>
+    <requirement2>
+    ...
+  <clicktype2>:
+    <requirement1>
+    <requirement2>
+    ...
+  ...
+
+  # This applied for all click types
+  DEFAULT:
+    <requirement1>
+    <requirement2>
+    ...
+```
+* **Note**
+  * List of Click Type: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html
+  * How to create requirements: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types
+* **Example**
+```yaml
+click-requirement:
+  LEFT:
+    item: "stone"
+    condition: "{money} > 10"
+  RIGHT:
+    level: 10
+  DEFAULT:
+    permission: "my.permission"
+```
+***
+### Command
+> Run command on clicked
+* **Keyword**: `command`
+* **Value Type**: `List Of String` (Support Variables)
+* **Format**
+```yaml
+# Simple
+command:
+- "command1"
+- "command2"
+- "command3"
+...
+
+# Advanced
+command:
+  <clicktype1>:
+  - "command1"
+  - "command2"
+  - "command3"
+  ...
+
+  <clicktype2>:
+  - "command1"
+  - "command2"
+  - "command3"
+  ...
+  
+  DEFAULT:
+  - "command1"
+  - "command2"
+  - "command3"
+  ...
+```
+* **Note**
+  * Special commands: https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-Types
+* **Example**
+```
+# Simple
+command:
+- "tell: &cHello World"
+- "spawn"
+
+# Advanced
+command:
+  LEFT:
+  - "tell: &cYou left-clicked"
+  RIGHT:
+  - "tell: &cYou right-clicked"
+  DEFAULT:
+  - "tell: &cCan not identify the click"
 ```
