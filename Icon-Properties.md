@@ -7,5 +7,6 @@
   <keyword_2>: <value2>
   ...
 ```
+* Depend on the icon's type, It may support this properties or not
 * Each property follows its own value settings, we will need to look further to understand it.
 ## Built-in Properties
