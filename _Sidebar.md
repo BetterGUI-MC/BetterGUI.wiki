@@ -11,7 +11,7 @@
 * Property
   * [Item Properties](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Properties)
   * [Icon Properties](https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon-Properties)
-* [Icon](https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon)
+* [Icon & Slot](https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon)
   * [Dummy Icon](https://github.com/BetterGUI-MC/BetterGUI/wiki/Dummy-Icon)
   * [Simple Icon](https://github.com/BetterGUI-MC/BetterGUI/wiki/Simple-Icon)
   * [List Icon](https://github.com/BetterGUI-MC/BetterGUI/wiki/List-Icon)
