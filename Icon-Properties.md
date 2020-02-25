@@ -176,12 +176,13 @@ command:
 * **Note**
   * Special commands: https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-Types
 * **Example**
-```
+```yaml
 # Simple
 command:
 - "tell: &cHello World"
 - "spawn"
-
+```
+```yaml
 # Advanced
 command:
   LEFT:
