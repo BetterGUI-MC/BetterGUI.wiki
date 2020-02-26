@@ -3,10 +3,21 @@
 * This plugin provides 2 built-in types of menu, each of them follows different format:
   * _Dummy Menu_ `dummy`
   * _Simple Menu_ `simple`
+* The default type is `simple`, which is _Simple Menu_ (You can change it in `config.yml`)
+* You may specify the menu type by using the property `menu-type` in `menu-settings`
+```yaml
+menu-settings:
+  menu-type: <type>
+  ...
+
+# Icons
+...
+```
 ## Example
 ```yaml
 # Menu settings
 menu-settings:
+  menu-type: simple # Optional. Will take the default type if not set
   rows: 1
   auto-refresh: 10
   name: '&c&lTest'
