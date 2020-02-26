@@ -4,7 +4,7 @@
 * It only allows _Item Properties_ and `variable` property
 * This is also the only type that is used by `Dummy Menu`
 ## Example
-```
+```yaml
 sword:
   type: dummy
   id: diamond_sword
