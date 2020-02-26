@@ -16,7 +16,7 @@
   * [Simple Icon](https://github.com/BetterGUI-MC/BetterGUI/wiki/Simple-Icon)
   * [List Icon](https://github.com/BetterGUI-MC/BetterGUI/wiki/List-Icon)
   * [Animated Icon](https://github.com/BetterGUI-MC/BetterGUI/wiki/Animated-Icon)
-* Menu Type
+* [Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Menu)
   * [Dummy Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Dummy-Menu)
   * [Simple Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Simple-Menu)
 * [Items.yml](https://github.com/BetterGUI-MC/BetterGUI/wiki/Items.yml)
