@@ -1,6 +1,6 @@
 **Q: Why does it look like Chest Commands?** <br>
 _A: Before starting this plugin, I also made a fork for Chest Commands called "Chest Commands GUI - Forked". Due to some frustrating problems while working with it, I decided to shut it down and make my own. I keep the old style because it's the simplest one and many people have used it for years._
 
-**Q: Why should I use this plugin** <br>
+**Q: Why should I use this plugin?** <br>
 _A: I don't know. I'm bad at giving you a motivation to use this. There are even a lot of GUI plugins that are somehow better than this. But this plugin preserve some basic features of a GUI plugin should have (like Chest Commands, one of the famous plugin). You can use this to make some basic or animated menus. The style of the menu settings is fairly simple to learn (but the wiki may not). You can join my Discord to get support, I'm happy to help you_ <br>
 _TL;DR: Basic features, simple style, good support_
