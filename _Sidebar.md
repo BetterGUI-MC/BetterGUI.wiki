@@ -19,5 +19,4 @@
 * [Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Menu)
   * [Dummy Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Dummy-Menu)
   * [Simple Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Simple-Menu)
-* [Items.yml](https://github.com/BetterGUI-MC/BetterGUI/wiki/Items.yml)
 ***
