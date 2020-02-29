@@ -70,7 +70,7 @@ test-damage: # This is a Simple Icon, We will talk about it later
 ```
 ***
 ## Add an addon
-1. Download the adddon
+1. Download the addon
 2. Go to the plugin folder and open the "addon" folder
 3. Copy/Cut the downloaded jar file and paste it to the folder
 4. Reload the plugin
