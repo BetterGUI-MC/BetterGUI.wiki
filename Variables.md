@@ -19,3 +19,5 @@
 | `{biome}` | The biome where the player is in |
 | `{ping}` | The player's ping/latency |
 | `{rainbow}` | A random color |
+| `{random_<number>}` | Create a number from 0 up to \<number\> |
+| `{random_<start>:<end>}` | Create a number from \<start\> to \<end\> |
