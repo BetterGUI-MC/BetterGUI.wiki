@@ -18,8 +18,8 @@
   * In some requirement types, If the value type is `String` or `List Of String`, you can use expressions and/or variables on it, as long as it returns the appropriate final value.
 * **Example**: Check if the level is higher. If not, send message. Otherwise, don't take it.
 ```yaml
-  value: 50
 level:
+  value: 50
   command:
   - "tell: &cWork harder"
   take: false
