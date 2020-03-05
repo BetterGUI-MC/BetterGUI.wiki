@@ -25,6 +25,7 @@ close-on-click: true
 * **Value Type**: `Number (in seconds)`
 * **Format**
 ```yaml
+# Simple
 cooldown:
   # The cooldown for each click type
   <click_type1>: <value>
@@ -36,9 +37,30 @@ cooldown:
   # Optional, if you don't need this
   DEFAULT: <value>
 
-  # The message if the player is in cooldown
-  # Optional
-  MESSAGE: <message>
+# Advanced
+  # The cooldown for each click type
+  <click_type1>:
+    value: <value>
+    command:
+    - command1
+    - command2
+    ...
+  <click_type2>:
+    value: <value>
+    command:
+    - command1
+    - command2
+    ...
+  ...
+
+  # This cooldown applies to any click type
+  # Optional, if you don't need this
+  DEFAULT:
+    value: <value>
+    command:
+    - command1
+    - command2
+    ...
 ```
 * **Note**
   * List of Click Type: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html
@@ -48,14 +70,21 @@ cooldown:
 # 3 seconds for any clicktypes
 cooldown:
   DEFAULT: 3
-```
-```yaml
-# 2 seconds for left click, 5 seconds for right click, with a fancy message
+
+# 2 seconds for left click, 5 seconds for right click
 cooldown:
   LEFT: 2
   RIGHT: 5
-  MESSAGE: "&cChill out my friend! You need to wait {cooldown_second}"
 ```
+
+# A advanced cooldown
+cooldown:
+  LEFT:
+    value: 10
+    command: "tell: &cCalm down"
+  RIGHT:
+    value: 20
+    command: "tell: &cCalm down"
 ***
 ### Variable
 > Create icon-only variables
