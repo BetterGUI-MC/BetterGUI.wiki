@@ -38,6 +38,7 @@ cooldown:
   DEFAULT: <value>
 
 # Advanced
+cooldown:
   # The cooldown for each click type
   <click_type1>:
     value: <value>
@@ -75,7 +76,6 @@ cooldown:
 cooldown:
   LEFT: 2
   RIGHT: 5
-```
 
 # A advanced cooldown
 cooldown:
@@ -85,6 +85,7 @@ cooldown:
   RIGHT:
     value: 20
     command: "tell: &cCalm down"
+```
 ***
 ### Variable
 > Create icon-only variables
@@ -210,8 +211,7 @@ command:
 command:
 - "tell: &cHello World"
 - "spawn"
-```
-```yaml
+
 # Advanced
 command:
   LEFT:
