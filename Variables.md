@@ -21,3 +21,4 @@
 | `{rainbow}` | A random color |
 | `{random_<number>}` | Create a number from 0 up to \<number\> |
 | `{random_<start>:<end>}` | Create a number from \<start\> to \<end\> |
+| `{condition_<expression>}`| Return the result of the expression |
