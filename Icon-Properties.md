@@ -23,6 +23,12 @@ close-on-click: true
 > Slow down the click spam, give the player time to break
 * **Keyword**: `cooldown`
 * **Value Type**: `Number (in seconds)`
+* **Note**
+  * Variables added when using this property
+    * `{<clicktype>_cooldown}` or `{default_cooldown}`: The cooldown in seconds
+    * `{<clicktype>_cooldown_s}` or `{default_cooldown_s}`: The cooldown in seconds
+    * `{<clicktype>_cooldown_m}` or `{default_cooldown_m}` : The cooldown in minutes
+    * `{<clicktype>_cooldown_h}` or `{default_cooldown_h}` : The cooldown in hours
 * **Format**
 ```yaml
 # Simple
