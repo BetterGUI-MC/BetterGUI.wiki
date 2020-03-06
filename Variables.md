@@ -1,4 +1,4 @@
-| Variable | Description
+| Variable | Description |
 | --- | -------------- |
 | `{player}` | The player's name |
 | `{online}` | The number of online players |
