@@ -1,6 +1,7 @@
 | Variable | Description |
 | --- | -------------- |
 | `{player}` | The player's name |
+| `{uuid}` | The player's unique id |
 | `{online}` | The number of online players |
 | `{max_players}` | Max players |
 | `{world}` | The name of the world where the player is in |
