@@ -144,6 +144,13 @@ view-requirement:
 * **Keyword**: `click-requirement`
 * **Format**
 ```yaml
+# Simple
+click-requirement:
+  <requirement1>
+  <requirement2>
+  ...
+
+# Advanced
 click-requirement:
   <clicktype1>:
     <requirement1>
@@ -166,6 +173,14 @@ click-requirement:
   * How to create requirements: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types
 * **Example**
 ```yaml
+# Simple
+click-requirement:
+  level:
+    value: 10
+    take: true
+  permission: my.permission
+
+# Advanced
 click-requirement:
   LEFT:
     item: "stone"
