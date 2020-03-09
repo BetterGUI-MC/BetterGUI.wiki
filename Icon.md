@@ -2,6 +2,7 @@
 * Icons are part of the menu, which represent the item and other elements (command, requirements,...)
 * There are different types of icon.
 * The plugin provides 4 built-in types of icon, each of them follows the different format
+  * _Raw Icon_: `raw`
   * _Simple Icon_: `simple`
   * _Dummy Icon_: `dummy`
   * _Animated Icon_: `animated`
