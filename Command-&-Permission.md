@@ -6,3 +6,4 @@
 | `reloadmenu` | bettergui.reload | Reload all menus |
 | `reloadplugin` | bettergui.reload | Reload the plugin |
 | | bettergui.\<filename\>.yml | The permission that is required to open the menu |
+| | bettergui.openmenu.bypass | Allow the player to open all menus |
