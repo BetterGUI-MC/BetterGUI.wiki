@@ -119,24 +119,37 @@ variable:
 * **Format**
 ```yaml
 view-requirement:
-  <requirement1>
-  <requirement2>
-  <requriement3>
-  <requirement4>
+  <name1>:
+    <requirement1>
+    <requirement2>
+    <requirement3>
+    success-command: # Optional
+    - command1
+    - command2
+  <name2>:
+    <requirement1>
+    <requirement2>
+    <requirement3>
+    success-command:
+    - command1
+    - command2
   ...
+  fail-command: # Optional
+  - command1
+  - command2
 ```
 * **Note**
   * How to create requirements: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types
 * **Example**
 ```yaml
-# View the icon if the level is higher than 50 and the player have an item named "stone" (from items.yml)
+# View the icon if the level is higher than 50
 view-requirement:
-  level:
-    value: 50
-    command:
-    - "tell: &cWork harder"
-    take: false
-  item: "stone"
+  test-level:
+    level:
+      value: 50
+      take: false
+  fail-command:
+  - "tell: &cWork harder"
 ```
 ***
 ### Click Requirement
@@ -146,26 +159,87 @@ view-requirement:
 ```yaml
 # Simple
 click-requirement:
-  <requirement1>
-  <requirement2>
+  <name1>:
+    <requirement1>
+    <requirement2>
+    <requirement3>
+    success-command: # Optional
+    - command1
+    - command2
+  <name2>:
+    <requirement1>
+    <requirement2>
+    <requirement3>
+    success-command:
+    - command1
+    - command2
   ...
+  fail-command: # Optional
+  - command1
+  - command2
 
 # Advanced
 click-requirement:
   <clicktype1>:
-    <requirement1>
-    <requirement2>
+    <name1>:
+      <requirement1>
+      <requirement2>
+      <requirement3>
+      success-command: # Optional
+      - command1
+      - command2
+    <name2>:
+      <requirement1>
+      <requirement2>
+      <requirement3>
+      success-command:
+      - command1
+      - command2
     ...
+    fail-command: # Optional
+    - command1
+    - command2
   <clicktype2>:
-    <requirement1>
-    <requirement2>
+    <name1>:
+      <requirement1>
+      <requirement2>
+      <requirement3>
+      success-command: # Optional
+      - command1
+      - command2
+    <name2>:
+      <requirement1>
+      <requirement2>
+      <requirement3>
+      success-command:
+      - command1
+      - command2
     ...
+    fail-command: # Optional
+    - command1
+    - command2
   ...
 
   # This applied for all click types
   DEFAULT:
-    <requirement1>
-    <requirement2>
+    <name1>:
+      <requirement1>
+      <requirement2>
+      <requirement3>
+      success-command: # Optional
+      - command1
+      - command2
+    <name2>:
+      <requirement1>
+      <requirement2>
+      <requirement3>
+      success-command:
+      - command1
+      - command2
+    ...
+    fail-command: # Optional
+    - command1
+    - command2
     ...
 ```
 * **Note**
@@ -175,20 +249,22 @@ click-requirement:
 ```yaml
 # Simple
 click-requirement:
-  level:
-    value: 10
-    take: true
-  permission: my.permission
+  test:
+    level: 10
+    permission: my.permission
 
 # Advanced
 click-requirement:
   LEFT:
-    item: "stone"
-    condition: "{money} > 10"
+    test1:
+      item: "stone"
+      condition: "{money} > 10"
   RIGHT:
-    level: 10
+    test2:
+      level: 10
   DEFAULT:
-    permission: "my.permission"
+    test3:
+      permission: "my.permission"
 ```
 ***
 ### Command
