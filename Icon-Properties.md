@@ -157,28 +157,6 @@ view-requirement:
 * **Keyword**: `click-requirement`
 * **Format**
 ```yaml
-# Simple
-click-requirement:
-  <name1>:
-    <requirement1>
-    <requirement2>
-    <requirement3>
-    success-command: # Optional
-    - command1
-    - command2
-  <name2>:
-    <requirement1>
-    <requirement2>
-    <requirement3>
-    success-command:
-    - command1
-    - command2
-  ...
-  fail-command: # Optional
-  - command1
-  - command2
-
-# Advanced
 click-requirement:
   <clicktype1>:
     <name1>:
@@ -247,13 +225,6 @@ click-requirement:
   * How to create requirements: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types
 * **Example**
 ```yaml
-# Simple
-click-requirement:
-  test:
-    level: 10
-    permission: my.permission
-
-# Advanced
 click-requirement:
   LEFT:
     test1:
