@@ -41,7 +41,15 @@ amount: "2 * 9 + 1"
 * **Keyword**: `name`
 * **Value Type**: `String` (Variables allowed)
 * **Final Value**: `String`
-* **Example**: `name: "&cTest"`
+* **Note**
+  * Bukkit/Spigot will ignore any empty string
+  * If you want to hide the display name, give it a space, a color code or whatever that is invisible to the menu.
+* **Example**: 
+```yaml
+name: " " # Hide the display name
+
+name: "&cTest"
+```
 ***
 ### Lore
 > Indicate the lore of the item
