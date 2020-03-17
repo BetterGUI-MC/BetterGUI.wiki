@@ -26,7 +26,12 @@ level:
 * **Final Value**: `True/False`
 * **Default Take**: `false` (unusable)
 * **Note**
-  * You can not use `"string1" == "string2"` to compare 2 strings. You have to use `STREQ("string1", "string2")` instead
+  * You can not use `==` to compare 2 strings, Here are some expressions for strings
+    * `STREQ("s1", "s2")`  : `s1` matches `s2`
+    * `STREQIC("s1", "s2")`: `s1` matches `s2` (case-insensitive)
+    * `STRCT("s1", "s2")`  : `s1` contains `s2`
+    * `STREDW("s1", "s2")` : `s1` ends with `s2`
+    * `STRSTW("s1", "s2")` : `s1` starts with `s2`
 * **Examples**
 ```yaml
 # Check if the player's world is "world"
