@@ -26,6 +26,7 @@ level:
 * **Final Value**: `True/False`
 * **Default Take**: `false` (unusable)
 * **Note**
+  * List of supported operators and expressions: https://github.com/uklimaschewski/EvalEx#supported-operators
   * You can not use `==` to compare 2 strings, Here are some expressions for strings
     * `STREQ("s1", "s2")`  : `s1` matches `s2`
     * `STREQIC("s1", "s2")`: `s1` matches `s2` (case-insensitive)
