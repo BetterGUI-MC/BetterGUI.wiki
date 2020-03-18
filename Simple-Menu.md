@@ -35,6 +35,9 @@ default-icon:
 * ``open-action``: The commands executed when opening the menu
 * ``close-action``: The commands executed when closing the menu
 * ``auto-refresh``: How long (in ticks) it takes to refresh the menu
+* ``view-requirement``: Requirements to open the menu
+  * It's similar to `view-requirement` in `Icon Properties`
+  * You can look at the format and examples here: https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon-Properties#view-requirement
 ## Example
 ```yaml
 # Menu settings
