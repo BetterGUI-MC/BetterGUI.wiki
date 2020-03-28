@@ -199,6 +199,11 @@ command:
 ```
 * **Note**
   * Special commands: https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-Types
+  * There are some requirement types that have built-in variables
+  * You can get these values as variables by using the format `{<click_type>_<requirement_set>_<requirement_type>}`
+  * Example variable usage (in the example menu, the icon "advanced_cooldown")
+    * `{left_test_cooldown}`
+    * `{right_test_cooldown}`
 * **Example**
 ```yaml
 # Simple
