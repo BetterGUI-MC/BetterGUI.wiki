@@ -47,6 +47,7 @@ condition: "{money} > 100"
 * **Value Type**: `String` or `Integer`
 * **Final Value**: `Integer`
 * **Default Take**: `true`
+* **Variable**: `require_levels`
 * **Examples**
 ```yaml
 level: 50
@@ -78,6 +79,11 @@ permission:
 * **Value Type**: `String` or `Integer`
 * **Final Value**: `Integer`
 * **Default Take**: `true` (start the cooldown)
+* **Variable**
+  * `cooldown`
+  * `cooldown_s` or `cooldown_seconds`
+  * `cooldown_m` or `cooldown_minutes`
+  * `cooldown_h` or `cooldown_hours`
 * **Examples**
 ```yaml
 cooldown: 60 # 60 seconds
