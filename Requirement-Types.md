@@ -72,3 +72,15 @@ permission:
 - "my.permission1"
 - "-my.permission.i.should.not.have"
 ```
+***
+### Cooldown
+* **Keyword**: `cooldown`
+* **Value Type**: `String` or `Integer`
+* **Final Value**: `Integer`
+* **Default Take**: `true` (start the cooldown)
+* **Examples**
+```yaml
+cooldown: 60 # 60 seconds
+
+cooldown: "{level} * 10" # level-based cooldown
+```
