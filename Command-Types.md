@@ -10,3 +10,4 @@
 | `tell: <message>` | Send a message to the player | `<message>` <br> the message to be sent | `tell: &cHello` |
 | `broadcast: <message>` | Broadcast a message to all online players | `<message>` <br> the message to be sent | `broadcast: &aHello World` |
 | `close-menu` | Close the menu |  | `close-menu` |
+| `update-menu` | Update the menu |  | `update-menu` |
