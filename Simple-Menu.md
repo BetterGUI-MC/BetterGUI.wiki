@@ -38,6 +38,7 @@ default-icon:
 * ``view-requirement``: Requirements to open the menu
   * It's similar to `view-requirement` in `Icon Properties`
   * You can look at the format and examples here: https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon-Properties#view-requirement
+* `close-requirement`: Similar to `view-requirement`, but for closing the menu
 ## Example
 ```yaml
 # Menu settings
