@@ -8,6 +8,7 @@
 ### Normal
 * [Command Types](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-Types)
 * [Requirement Types](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types)
+* [Requirement Set](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Set)
 * Property
   * [Item Properties](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Properties)
   * [Icon Properties](https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon-Properties)
