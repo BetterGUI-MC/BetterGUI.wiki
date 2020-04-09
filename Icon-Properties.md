@@ -45,27 +45,16 @@ variable:
 * **Format**
 ```yaml
 view-requirement:
-  <name1>:
-    <requirement1>
-    <requirement2>
-    <requirement3>
-    success-command: # Optional
-    - command1
-    - command2
-  <name2>:
-    <requirement1>
-    <requirement2>
-    <requirement3>
-    success-command:
-    - command1
-    - command2
+  <requirement_set_1>
+  <requirement_set_2>
+  <requirement_set_3>
   ...
   fail-command: # Optional
   - command1
   - command2
 ```
 * **Note**
-  * How to create requirements: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types
+  * How to create requirement sets: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Set
 * **Example**
 ```yaml
 # View the icon if the level is higher than 50
@@ -85,39 +74,17 @@ view-requirement:
 ```yaml
 click-requirement:
   <clicktype1>:
-    <name1>:
-      <requirement1>
-      <requirement2>
-      <requirement3>
-      success-command: # Optional
-      - command1
-      - command2
-    <name2>:
-      <requirement1>
-      <requirement2>
-      <requirement3>
-      success-command:
-      - command1
-      - command2
+    <requirement_set_1>
+    <requirement_set_2>
+    <requirement_set_3>
     ...
     fail-command: # Optional
     - command1
     - command2
   <clicktype2>:
-    <name1>:
-      <requirement1>
-      <requirement2>
-      <requirement3>
-      success-command: # Optional
-      - command1
-      - command2
-    <name2>:
-      <requirement1>
-      <requirement2>
-      <requirement3>
-      success-command:
-      - command1
-      - command2
+    <requirement_set_1>
+    <requirement_set_2>
+    <requirement_set_3>
     ...
     fail-command: # Optional
     - command1
@@ -126,20 +93,9 @@ click-requirement:
 
   # This applied for all click types
   DEFAULT:
-    <name1>:
-      <requirement1>
-      <requirement2>
-      <requirement3>
-      success-command: # Optional
-      - command1
-      - command2
-    <name2>:
-      <requirement1>
-      <requirement2>
-      <requirement3>
-      success-command:
-      - command1
-      - command2
+    <requirement_set_1>
+    <requirement_set_2>
+    <requirement_set_3>
     ...
     fail-command: # Optional
     - command1
@@ -148,7 +104,7 @@ click-requirement:
 ```
 * **Note**
   * List of Click Type: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html
-  * How to create requirements: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Types
+  * How to create requirement sets: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Set
   * There are some requirement types that have built-in variables
   * You can get these values as variables by using the format `{<click_type>_<requirement_set>_<requirement_variable>}`
   * Example variable usage (in the example menu, the icon "advanced_cooldown")
