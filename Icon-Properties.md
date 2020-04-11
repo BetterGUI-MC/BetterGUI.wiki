@@ -116,7 +116,7 @@ click-requirement:
   LEFT:
     test1:
       item: "stone"
-      condition: "{money} > 10"
+      condition: "{level} > 10"
   RIGHT:
     test2:
       level: 10
