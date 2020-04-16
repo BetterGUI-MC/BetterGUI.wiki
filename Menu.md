@@ -1,8 +1,9 @@
 ## Info
-* A menu is a bunch of icons, with some backgound settings to make the menu look fabulous
+* A menu is a bunch of icons, with some background settings to make the menu look fabulous
 * This plugin provides 2 built-in types of menu, each of them follows different format:
   * _Dummy Menu_ `dummy`
   * _Simple Menu_ `simple`
+  * _Args Menu_ `args`
 * The default type is `simple`, which is _Simple Menu_ (You can change it in `config.yml`)
 * You may specify the menu type by using the property `menu-type` in `menu-settings`
 ```yaml
