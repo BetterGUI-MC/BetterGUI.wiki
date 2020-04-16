@@ -41,6 +41,7 @@ default-icon:
 * `close-requirement`: Similar to `view-requirement`, but for closing the menu
 * `variable`: A bunch of user-defined variables that can be used in all the icons in the menu
   * You can look at the format and examples here: https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon-Properties#variable
+* `clone-icon`: Whether it'll clone the icons for every slot
 ## Example
 ```yaml
 # Menu settings
