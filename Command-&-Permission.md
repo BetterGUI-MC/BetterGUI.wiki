@@ -2,7 +2,7 @@
 | --- | --- | :---: |
 | `bettergui` | bettergui.help | Show available commands and menu commands |
 | `addons` | bettergui.addons | Get the loaded addons |
-| `openmenu <filename.yml> [player]` | bettergui.openmenu | Open the specific menu (for a specific player) |
+| `openmenu <filename.yml> [player] [args]` | bettergui.openmenu | Open the specific menu (for a specific player) |
 | `reloadmenu` | bettergui.reload | Reload all menus |
 | `reloadplugin` | bettergui.reload | Reload the plugin |
 | | bettergui.\<filename\>.yml | The permission that is required to open the menu |
