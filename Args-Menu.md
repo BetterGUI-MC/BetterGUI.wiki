@@ -5,7 +5,7 @@
 * With support for command arguments as variables
 ## Available settings
 * `min-args`: Minimum arguments to open the menu
-* `min-args-action`: The command executed when the arguments is lower than `min-args`
+* `min-args-action`: The commands executed when the arguments is lower than `min-args`
 * `clear-args-on-close`: Whether the menu clears the stored arguments when the player closes the menu
 * `args`: A list of arguments to register as variables `{arg_<name>}`
 ## Example
