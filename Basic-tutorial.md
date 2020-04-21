@@ -33,9 +33,8 @@ test-list: # This is a List Icon, We will talk about it later
       command:
       - 'give-money: 100'
       view-requirement:
-        condition:
-          value: '{money} < 100'
-          message: ''
+        test:
+          condition: '{money} < 100'
       name: '&cClick here'
       Lore:
       - '&eYour Money: &f{money_formatted}'
