@@ -7,3 +7,6 @@ _TL;DR: Basic features, simple style, good support_
 
 **Q: Why don't you combine all features from addons into one big plugin?** <br>
 _A: One of the goals of this plugin is to create a plugin that can be used by any type of servers. Since I don't know which feature is commonly used, combining all features would be a waste of resources, as some functions are rarely used. So I give the users the choice of choosing which features they want._
+
+**Q: Why does the item in my hand do weird animations when I open a menu?** <br>
+_A: If you are talking about the flickering thing, It's on Spigot side. Since my plugin allows animated icons, it's necessary to update the whole inventory after some time. You can fix it by setting `auto-refresh` to something below zero, like `-1`, but your animated icons will not work_
