@@ -33,6 +33,7 @@ level:
     * `STRCT("s1", "s2")`  : `s1` contains `s2`
     * `STREDW("s1", "s2")` : `s1` ends with `s2`
     * `STRSTW("s1", "s2")` : `s1` starts with `s2`
+    * `STRLEN("s1")`       : get the length of `s1`
 * **Examples**
 ```yaml
 # Check if the player's world is "world"
