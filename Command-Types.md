@@ -11,3 +11,4 @@
 | `broadcast: <message>` | Broadcast a message to all online players | `<message>` <br> the message to be sent | `broadcast: &aHello World` |
 | `close-menu` | Close the menu |  | `close-menu` |
 | `update-menu` | Update the menu |  | `update-menu` |
+| `permission: <permission> <command>` | Execute the command with the permission included | `<permission>` <br> the permission <br> `<command>` <br> the command | `permission: essential.fly fly` |
