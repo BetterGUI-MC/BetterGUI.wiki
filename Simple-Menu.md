@@ -42,7 +42,6 @@ default-icon:
 * `variable`: A bunch of user-defined variables that can be used in all the icons in the menu
   * You can look at the format and examples here: https://github.com/BetterGUI-MC/BetterGUI/wiki/Icon-Properties#variable
 * `clone-icon`: Whether it'll clone the icons for every slot
-* `check-only-on-creation`: Whether the `view-requirement` should be checked only on creation or after every refresh.
 ## Example
 ```yaml
 # Menu settings
