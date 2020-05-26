@@ -19,12 +19,21 @@ level:
   take: false
 ```
 ***
+## Inverted Requirement
+* Some types can be inverted by adding the prefix "not-"
+* Examples:
+```yaml
+# Check if the player doesn't have the permission "my.permission"
+not-permission: "my.permission"
+```
+***
 ## Built-in Types
 ### Condition
 * **Keyword**: `condition`
 * **Value Type**: `String` or `List of String`
 * **Final Value**: `True/False`
 * **Default Take**: `false` (unusable)
+* **Support Inverted**
 * **Note**
   * List of supported operators and expressions: https://github.com/uklimaschewski/EvalEx#supported-operators
   * You can not use `==` to compare 2 strings, Here are some expressions for strings
@@ -48,6 +57,7 @@ condition: "{money} > 100"
 * **Value Type**: `String` or `Integer`
 * **Final Value**: `Integer`
 * **Default Take**: `true`
+* **Support Inverted**
 * **Variable**: `require_levels`
 * **Examples**
 ```yaml
@@ -63,6 +73,7 @@ level:
 * **Value Type**: `String` or `List Of String`
 * **Final Value**: `List Of String`
 * **Default Take**: `false` (unusable)
+* **Support Inverted**
 * **Note**
   * You can add `-` before the value to negate the permission (check if the player don't have that permission)
   * Ex: `-my.negated.permission`
