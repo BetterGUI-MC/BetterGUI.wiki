@@ -4,6 +4,8 @@
 * This is a special icon that contains multiple icons
 * When the player open a menu including this icon, the plugin will check through all "child" icons top-down.
 * If there is an icon that can be shown by the player, the plugin will show it.
+## Other Nodes
+* `keep-current-index`: Whether the icon keeps the current child icon on every refresh or checks all the child icons again
 ## Format
 ```yaml
 <icon>:
@@ -20,6 +22,7 @@
 test-condition:
   position-x: 2
   type: list
+  keep-current-index: true
   child:
     # Will be shown if the player is in "world"
     world:
