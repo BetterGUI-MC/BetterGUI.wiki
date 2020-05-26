@@ -103,7 +103,7 @@ click-requirement:
     ...
 ```
 * **Note**
-  * List of Click Type: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html
+  * List of Click Type: https://bettergui-mc.github.io/BetterGUI/me/hsgamer/bettergui/util/MenuClickType.html
   * How to create requirement sets: https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Set
   * There are some requirement types that have built-in variables
   * You can get these values as variables by using the format `{<click_type>_<requirement_set>_<requirement_variable>}`
@@ -159,6 +159,7 @@ command:
   ...
 ```
 * **Note**
+  * List of Click Type: https://bettergui-mc.github.io/BetterGUI/me/hsgamer/bettergui/util/MenuClickType.html
   * Special commands: https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-Types
 * **Example**
 ```yaml
