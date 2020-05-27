@@ -3,6 +3,7 @@
 * This is a variation of Simple Menu
 * The same format
 * With support for command arguments as variables
+* Include `{merged_args}` which gives all the arguments the player types in
 ## Available settings
 * `min-args`: Minimum arguments to open the menu
 * `min-args-action`: The commands executed when the arguments is lower than `min-args`
