@@ -20,7 +20,7 @@ level:
 ```
 ***
 ## Inverted Requirement
-* Some types can be inverted by adding the prefix "not-"
+* Some types can be inverted (check if the player didn't meet the requirement) by adding the prefix "not-"
 * Examples:
 ```yaml
 # Check if the player doesn't have the permission "my.permission"
