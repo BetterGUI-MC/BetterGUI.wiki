@@ -1,5 +1,5 @@
 ### config.yml
-```
+```yaml
 # The default type when loading menus from the "menu" folder
 default-menu-type: simple
 # The default type when loading icons from the "menu" folder
@@ -10,10 +10,12 @@ metrics: true
 use-modern-click-type: false
 # Whether the plugin replaces all similar variables on every check
 replace-all-variables-each-check: true
+# Force the inventory to be updated every refresh time
+forced-update-inventory: false
 ```
 ***
 ### messages.yml
-```
+```yaml
 prefix: '&f[&bBetterGUI&f] '
 prefix: '&f[&bBetterGUI&f] '
 no-permission: '&cYou don''t have permission to do this'
