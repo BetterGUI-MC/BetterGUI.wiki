@@ -2,6 +2,7 @@
 ## Info
 * This is also a List Icon, but instead of checking top-down, the plugin will go through frame-by-frame during a refresh.
 * This also introduce the use of `update` property, which indicates how many refresh step is required to go to the next frame icon.
+* With the new version (3.1+), there is also a `view-requirement` node for this icon (similar to Simple Icon)
 ## Format
 ```yaml
 <icon>:
