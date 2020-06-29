@@ -5,6 +5,6 @@
 | `openmenu <filename.yml> [player] [args]` | bettergui.openmenu | Open the specific menu (for a specific player) |
 | `reloadmenu` | bettergui.reload | Reload all menus |
 | `reloadplugin` | bettergui.reload | Reload the plugin |
-| `addondownloader` | `bettergui.addons.downloader` | Open the addon downloader |
+| `addondownloader` | bettergui.addons.downloader | Open the addon downloader |
 | | bettergui.\<filename\>.yml | The permission that is required to open the menu |
 | | bettergui.openmenu.bypass | Allow the player to open all menus |
