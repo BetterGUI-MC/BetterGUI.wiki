@@ -54,34 +54,6 @@ menu-settings:
   open-action:
   - "tell: &eYou opened the example menu"
 
-# List Icon
-test-list:
-  position-x: 1
-  type: list
-  child:
-    test:
-      command:
-      - 'give-money: 100'
-      view-requirement:
-        condition:
-          value: '{money} < 100'
-          message: ''
-      name: '&cClick here'
-      Lore:
-      - '&eYour Money: &f{money_formatted}'
-      id: dirt
-      aMOunt: 2
-    test2:
-      command:
-      - 'give-money: 100'
-      - 'condition: {money} > 300'
-      - 'tell: &cYou greedy'
-      - 'console: eco set {player} 0'
-      name: '&bNow you are rich'
-      Lore:
-      - '&eYour Money: &f{money_formatted}'
-      id: diamond
-
 # Simple Icon
 test-flag:
   position-x: 3
@@ -110,23 +82,4 @@ test-damage:
   - UNBREAKING, 1
   - DAMAGE_ALL, 4
   damage: 1000
-
-# Simple Icon
-test-item-requirement:
-  position-x: 6
-  id: diamond_sword
-  name: '&cItem Requirement'
-  command:
-    LEFT:
-    - 'give: test1'
-    RIGHT:
-    - 'tell: &aThank you for paying back'
-  click-requirement:
-    RIGHT:
-      item:
-        value: test1:false
-        command:
-        - 'tell: &cYou need a sword'
-        - 'give: test1'
-        - 'tell: &c Here'
 ```
