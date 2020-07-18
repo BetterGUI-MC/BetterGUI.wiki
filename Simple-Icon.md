@@ -9,16 +9,14 @@
 ```yaml
 simple:
   # Icon properties
-  command:
-  - 'give-money: 100'
   view-requirement:
-    condition:
-      value: '{money} < 100'
-      message: ''
+    test-level:
+      condition:
+        value: '{level} > 10'
   # Item properties
   name: '&cClick here'
   lore:
-  - '&eYour Money: &f{money_formatted}'
+  - '&eYour Level: &f{level}'
   id: dirt
   amount: 2
   check-only-on-creation: true
