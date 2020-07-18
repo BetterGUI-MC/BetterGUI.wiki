@@ -27,13 +27,15 @@ test-condition:
     # Will be shown if the player is in "world"
     world:
       view-requirement:
-        condition: STREQ("{world}", "world")
+        test-world:
+          condition: STREQ("{world}", "world")
       name: '&aYou are in {world}'
       id: grass
     # Will be shown if the player is in "world_nether"
     nether:
       view-requirement:
-        condition: STREQ("{world}", "world_nether")
+        test-world:
+          condition: STREQ("{world}", "world_nether")
       name: '&aYou are in {world}'
       id: netherrack
 ```
