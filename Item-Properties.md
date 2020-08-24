@@ -105,3 +105,26 @@ flag:
 damage: 10
 damage: "2 * 6 + 21"
 ```
+***
+### Skull
+> Indicate the skull meta
+* **Keyword**: `head`, `skull` or `skull-owner`
+* **Value Type**: `String` (Variables allowed)
+* **Final Value**: `String`
+* **Note**
+  * This supports Name, UUID, Base64 and URL
+  * For URL, you should use the `textures.minecraft.net` URL for the best
+* **Example**
+```yaml
+# Name
+skull: "HSGamer"
+
+# UUID
+skull: "7acc67dc-8b84-4f8d-b7ad-ec81e758f5a1"
+
+# URL
+skull: "http://textures.minecraft.net/texture/617700e458b0c7460c88dbde7b98d3d7c80fe958b64cb79de1b4bb1f27d9080"
+
+# Base64
+skull: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjE3NzAwZTQ1OGIwYzc0NjBjODhkYmRlN2I5OGQzZDdjODBmZTk1OGI2NGNiNzlkZTFiNGJiMWYyN2Q5MDgwIn19fQ=="
+```
