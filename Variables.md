@@ -23,3 +23,5 @@
 | `{random_<number>}` | Create a number from 0 up to \<number\> |
 | `{random_<start>:<end>}` | Create a number from \<start\> to \<end\> |
 | `{condition_<expression>}`| Return the result of the expression |
+| `{hrainbow}` | A random color (1.16+) |
+| `{hcolor_<rrggbb>}` | the HEX color (1.16+) |
