@@ -18,12 +18,22 @@ test-damage:
 ## Built-in Properties
 ### Material
 > Indicate the material of the item
-* **Keyword**: `id`, `material`
+* **Keyword**: `id`, `material`, `mat`
 * **Value Type**: `String` (Variables allowed)
 * **Final Value**: `Material`
 * **Note**
   * List of Material: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 * **Example**: `id: diamond_sword`
+***
+### Raw Material
+> Indicate the material of the item (Mainly used in modded servers)
+* **Keyword**: `raw-id`, `raw-material`, `raw-mat`
+* **Value Type**: `String` (Variables allowed)
+* **Final Value**: `Material`
+* **Note**
+  * Unlike `Material`, The Material List of this property depends on the version your server is using. It's also case-sensitive
+  * You should check The Material List on the appropriate version to make this work.
+* **Example**: `raw-id: DIAMOND_SWORD`
 ***
 ### Amount
 > Indicate the visual amount of the item
