@@ -31,7 +31,7 @@ test-damage:
 * **Value Type**: `String` (Variables allowed)
 * **Final Value**: `Material`
 * **Note**
-  * Unlike `Material`, The Material List of this property depends on the version your server is using. It's also case-sensitive
+  * Unlike [Material](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Properties#material), The Material List of this property depends on the version your server is using. It's also case-sensitive
   * You should check The Material List on the appropriate version to make this work.
 * **Example**: `raw-id: DIAMOND_SWORD`
 ***
