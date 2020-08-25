@@ -13,5 +13,5 @@
 | `update-menu` | Update the menu |  | `update-menu` |
 | `permission: <permission> <command>` | Execute the command with the permission included | `<permission>` <br> the permission <br> `<command>` <br> the command | `permission: essential.fly fly` |
 | `sound: <sound> [volume] [pitch]` | Play the sound | `<sound>` the sound <br> `<volume>` the volume <br> `<pitch>` the pitch | `sound: BURP 0.5f 1` |
-| `raw-sound: <sound>, [volume], [pitch]` | Play the sound <br> Mainly used for external sounds | `<sound>` the sound <br> `<volume>` the volume <br> `<pitch>` the pitch | `raw-sound: entity.experience_orb.pickup 1 1` |
+| `raw-sound: <sound>, [volume], [pitch]` | Play the sound <br> Used in external sounds | `<sound>` the sound <br> `<volume>` the volume <br> `<pitch>` the pitch | `raw-sound: entity.experience_orb.pickup 1 1` |
 | `music: <format>` | Play the music | `<format>` the format <br> [Format](https://github.com/CryptoMorin/XSeries/blob/8a77f7b24e036b1614876ef7ecb8d68c2122f059/src/main/java/com/cryptomorin/xseries/NoteBlockMusic.java#L127-L160) | `music: BD,G,3,20`
