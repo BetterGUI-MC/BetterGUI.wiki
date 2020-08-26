@@ -138,3 +138,33 @@ skull: "http://textures.minecraft.net/texture/617700e458b0c7460c88dbde7b98d3d7c8
 # Base64
 skull: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjE3NzAwZTQ1OGIwYzc0NjBjODhkYmRlN2I5OGQzZDdjODBmZTk1OGI2NGNiNzlkZTFiNGJiMWYyN2Q5MDgwIn19fQ=="
 ```
+***
+### NBT Data
+> Indicate the NBT data of the item *([NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) Required)*
+* **Keyword**: `nbt` or `nbt-data`
+* **Value Type**: `String` (Variables allowed)
+* **Final Value**: `String` (JSON Format)
+* **Example**
+```yaml
+nbt-data: '{display: {color: 8910400}}'
+```
+***
+### Hide Attributes
+> Hide all atributes *([NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) Required)*
+* **Keyword**: `hide-attributes`
+* **Value Type**: `true/false`
+* **Final Value**: `true/false`
+* **Example**
+```yaml
+hide-attributes: true
+```
+***
+### Unbreakable
+> Make the item unbreakable *([NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) Required)*
+* **Keyword**: `unbreakable`
+* **Value Type**: `true/false`
+* **Final Value**: `true/false`
+* **Example**
+```yaml
+unbreakable: true
+```
