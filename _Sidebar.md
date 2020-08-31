@@ -22,3 +22,8 @@
   * [Simple Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Simple-Menu)
   * [Args Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Args-Menu)
 ***
+### Hard
+* Developer Guide
+  * Add as a dependency
+  * Create an addon
+* [Javadocs](https://bettergui-mc.github.io/BetterGUI)
