@@ -24,6 +24,6 @@
 ***
 ### Hard
 * Developer Guide
-  * Add as a dependency
+  * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
   * Create an addon
 * [Javadocs](https://bettergui-mc.github.io/BetterGUI)
