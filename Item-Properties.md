@@ -168,3 +168,20 @@ hide-attributes: true
 ```yaml
 unbreakable: true
 ```
+***
+### Potion Effect
+> Indicate the effects of the potion
+* **Keyword**: `potion` or `effect`
+* **Value Type**: `List Of String` (Variables allowed)
+* **Final Value**: `List Of Effects`
+* **Note**
+  * The value follows the format: `<effect>` or `<effect> <duration> <amplifier>`
+  * List of Effects: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+* **Example**
+```yaml
+effect:
+- "SPEED"
+- "WEAKNESS, 30, 1"
+- "UNLUCK 100"
+- "SLOW_FALLING 30 2"
+```
