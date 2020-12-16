@@ -79,8 +79,9 @@
   * Potion Effect
   * Skull
 * Variable
-  * Built-in
-  * Menu 
+  * Built-in Variables
+  * Menu Variable
+  * Hook to PlaceholderAPI
 ***
 ### Developer
 * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
