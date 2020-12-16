@@ -2,7 +2,6 @@
 * [Tutorial](https://github.com/BetterGUI-MC/BetterGUI/wiki/Basic-tutorial)
 * [Command & Permission](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-&-Permission)
 * [Config & Message](https://github.com/BetterGUI-MC/BetterGUI/wiki/Config-&-Message)
-* [Variables](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variables)
 * [FAQs](https://github.com/BetterGUI-MC/BetterGUI/wiki/FAQs)
 ***
 ### Maker & Creator
