@@ -1,12 +1,12 @@
-### Basic
+# Basic
 * [Tutorial](https://github.com/BetterGUI-MC/BetterGUI/wiki/Basic-tutorial)
 * [Command & Permission](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-&-Permission)
 * [Config & Message](https://github.com/BetterGUI-MC/BetterGUI/wiki/Config-&-Message)
 * [FAQs](https://github.com/BetterGUI-MC/BetterGUI/wiki/FAQs)
 ***
-### Maker & Creator
-* Overview
-* Menu
+# Maker & Creator
+## Overview
+## Menu
   * Simple Menu
     * open-action
     * close-action
@@ -23,7 +23,7 @@
     * args
     * min-args-action
     * default-args
-* Button
+## Button
   * Simple Button
     * close-on-click
     * command / action
@@ -47,7 +47,7 @@
     * check-only-on-creation
   * Template Button
     * template
-* Action
+## Action
   * Back Menu
   * Close Menu
   * Update Menu
@@ -62,12 +62,12 @@
   * Raw Sound
   * Condition
   * Delay
-* Requirement
+## Requirement
   * Cooldown
   * Condition
   * Level
   * Permission
-* Item Modifier
+## Item Modifier
   * Material
   * Raw Material
   * Name
@@ -78,11 +78,11 @@
   * Item Flag
   * Potion Effect
   * Skull
-* Variable
+## Variable
   * Built-in Variables
   * Menu Variable
   * Hook to PlaceholderAPI
 ***
-### Developer
+# Developer
 * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
 * [Javadocs](https://bettergui-mc.github.io/BetterGUI)
