@@ -78,6 +78,9 @@
   * Item Flag
   * Potion Effect
   * Skull
+* Variable
+  * Built-in
+  * Menu 
 ***
 ### Developer
 * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
