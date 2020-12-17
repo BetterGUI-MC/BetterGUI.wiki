@@ -46,22 +46,22 @@
   * check-only-on-creation
 * Template Button
   * template
-## Action
-* Back Menu
-* Close Menu
-* Update Menu
-* Open Menu
-* Console Executor
-* Player Executor
-* Permission Executor
-* OP Executor
-* Broadcast
-* Tell
-* Music
-* Sound
-* Raw Sound
-* Condition
-* Delay
+## [Action](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action)
+* [Back Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#back)
+* [Close Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#close)
+* [Update Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#update)
+* [Open Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#open)
+* [Console Executor](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#console)
+* [Player Executor](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#player)
+* [OP Executor](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#op)
+* [Permission Executor](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#permission)
+* [Broadcast](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#broadcast)
+* [Tell](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#tell)
+* [Music](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#music)
+* [Sound](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#sound-1)
+* [Raw Sound](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#raw-sound)
+* [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#condition)
+* [Delay](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#delay)
 ## Requirement
 * Cooldown
 * Condition
