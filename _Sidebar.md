@@ -62,11 +62,11 @@
 * [Raw Sound](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#raw-sound)
 * [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#condition)
 * [Delay](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#delay)
-## Requirement
-* Cooldown
-* Condition
-* Level
-* Permission
+## [Requirement](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement)
+* [Cooldown](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#cooldown)
+* [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#condition)
+* [Level](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#level)
+* [Permission](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#permission)
 ## Item Modifier
 * Material
 * Raw Material
