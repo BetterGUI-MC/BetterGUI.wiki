@@ -58,6 +58,7 @@
 * Broadcast
 * Tell
 * Music
+* Sound
 * Raw Sound
 * Condition
 * Delay
