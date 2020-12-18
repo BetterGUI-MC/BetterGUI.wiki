@@ -67,17 +67,17 @@
 * [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#condition)
 * [Level](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#level)
 * [Permission](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#permission)
-## Item Modifier
-* Material
-* Raw Material
-* Name
-* Lore
-* Amount
-* Durability
-* Enchantment
-* Item Flag
-* Potion Effect
-* Skull
+## [Item Modifier](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier)
+* [Material](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#material)
+* [Raw Material](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#raw-material)
+* [Name](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#name)
+* [Lore](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#lore)
+* [Amount](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#amount)
+* [Durability](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#durability)
+* [Enchantment](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#enchantment)
+* [Item Flag](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#item-flag)
+* [Potion Effect](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#potion-effect)
+* [Skull](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#skull)
 ## Variable
 * Built-in Variables
 * Menu Variable
