@@ -84,7 +84,7 @@
 * Menu Variable
 * Hook to PlaceholderAPI
 ## Misc
-* Message Color
+* [Message Color](https://github.com/BetterGUI-MC/BetterGUI/wiki/Message-Color)
 # Developer
 * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
 * [Javadocs](https://bettergui-mc.github.io/BetterGUI)
