@@ -23,14 +23,6 @@ condition:
 ...
 ```
 * This requirement will check if the player meets some certain `<condition>`
-* This requirement accepts string comparison with some functions:
-  * `STRCT("this", "is")` check if `is` is in `this` (`this` contains `is`)
-  * `STREDW("String", "ing")` check if `String` ends with `ing`
-  * `STREQ("str1", "str1")` check if `str1` equals `str1`
-  * `STREQIC("str1", "str1")` check if `str1` equals `str1` (case-insensitive)
-  * `STRLEN("Hello World")` get the length of `Hello World`
-  * `STRMP("String", "String-?")` check if `String` matches the RegExr pattern `String-?`
-  * `STRSTW("String", "Str")` check if `String` starts with `Str`
 * An example for this can be found in the example menu: [Here](https://github.com/BetterGUI-MC/BetterGUI/blob/17209a29e6b9948fd15991916a25a42763a68c6a/src/main/resources/menu/example.yml#L281)
 ## Level
 * **The format**
