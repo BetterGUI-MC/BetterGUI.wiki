@@ -85,6 +85,7 @@
 * [Hook to PlaceholderAPI](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variable#hook-to-placeholderapi)
 ## Misc
 * [Message Color](https://github.com/BetterGUI-MC/BetterGUI/wiki/Message-Color)
+* [Expression & Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Expression-&-Condition)
 # Developer
 * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
 * [Javadocs](https://bettergui-mc.github.io/BetterGUI)
