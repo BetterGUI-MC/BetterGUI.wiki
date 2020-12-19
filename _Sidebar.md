@@ -71,6 +71,7 @@
 ## Misc
 * [Message Color](https://github.com/BetterGUI-MC/BetterGUI/wiki/Message-Color)
 * [Expression & Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Expression-&-Condition)
+* [Click Types](https://github.com/BetterGUI-MC/BetterGUI/wiki/Click-types)
 # Developer
 * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
 * [Javadocs](https://bettergui-mc.github.io/BetterGUI)
