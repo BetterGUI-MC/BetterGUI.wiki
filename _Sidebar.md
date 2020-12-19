@@ -62,6 +62,7 @@
 * [Raw Sound](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#raw-sound)
 * [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#condition)
 * [Delay](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#delay)
+## Requirement Set
 ## [Requirement](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement)
 * [Cooldown](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#cooldown)
 * [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#condition)
@@ -82,6 +83,8 @@
 * Built-in Variables
 * Menu Variable
 * Hook to PlaceholderAPI
+## Misc
+* Message Color
 # Developer
 * [Add as a dependency](https://github.com/BetterGUI-MC/BetterGUI/wiki/Add-as-a-dependency)
 * [Javadocs](https://bettergui-mc.github.io/BetterGUI)
