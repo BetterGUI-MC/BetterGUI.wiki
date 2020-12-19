@@ -22,15 +22,15 @@
   * args
   * min-args-action
   * default-args
-## Button
-* Empty Button
-* Dummy Button
-* Air Button
-* Simple Button
-* Animated Button
-* Predicate Button
-* List Button
-* Template Button
+## [Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button)
+* [Empty Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#empty-button)
+* [Dummy Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#dummy-button)
+* [Air Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#air-button)
+* [Simple Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#simple-button)
+* [Animated Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#animated-button)
+* [Predicate Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#predicate-button)
+* [List Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#list-button)
+* [Template Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#template-button)
 ## [Action](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action)
 * [Back Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#back)
 * [Close Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#close)
