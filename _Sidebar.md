@@ -62,7 +62,7 @@
 * [Raw Sound](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#raw-sound)
 * [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#condition)
 * [Delay](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#delay)
-## Requirement Set
+## [Requirement Set](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement-Set)
 ## [Requirement](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement)
 * [Cooldown](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#cooldown)
 * [Condition](https://github.com/BetterGUI-MC/BetterGUI/wiki/Requirement#condition)
