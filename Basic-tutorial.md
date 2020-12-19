@@ -5,7 +5,6 @@
 4. Stop the server
 5. Make some configs and menus
 6. Start the server and voila
-***
 ## Add a menu
 1. Go to the plugin folder and open the "menu" folder
 2. Create a ".yml" file
@@ -14,60 +13,6 @@
 5. Save the file
 6. Reload the plugin
 7. Done
-
-* Example of a menu
-```yaml
-# Menu settings
-menu-settings:
-  rows: 1
-  auto-refresh: 10
-  name: '&c&lTest'
-  command: menu
-
-# Icons
-test-list: # This is a List Icon, We will talk about it later
-  position-x: 1
-  type: list
-  child:
-    test:
-      command:
-      - 'give-money: 100'
-      view-requirement:
-        test:
-          condition: '{money} < 100'
-      name: '&cClick here'
-      Lore:
-      - '&eYour Money: &f{money_formatted}'
-      id: dirt
-      aMOunt: 2
-    test2:
-      command:
-      - 'give-money: 100'
-      - 'condition: {money} > 300'
-      - 'tell: &cYou greedy'
-      - 'console: eco set {player} 0'
-      name: '&bNow you are rich'
-      Lore:
-      - '&eYour Money: &f{money_formatted}'
-      id: diamond
-
-random: # This is a Simple Icon, We will talk about it later
-  id: clock
-  name: '&dRandom'
-  position-x: 4
-  lore:
-  - 'Number: {random_2:3}'
-
-test-damage: # This is a Simple Icon, We will talk about it later
-  position-x: 5
-  id: diamond_sword
-  name: '&cJust A Sword (Old)'
-  enchant:
-  - UNBREAKING, 1
-  - DAMAGE_ALL, 4
-  damage: 1000
-```
-***
 ## Add an addon
 1. Download the addon
 2. Go to the plugin folder and open the "addon" folder
