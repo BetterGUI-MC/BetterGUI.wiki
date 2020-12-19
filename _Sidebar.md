@@ -28,8 +28,8 @@
 * Air Button
 * Simple Button
 * Animated Button
-* List Button
 * Predicate Button
+* List Button
 * Template Button
 ## [Action](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action)
 * [Back Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#back)
