@@ -23,8 +23,8 @@
   * min-args-action
   * default-args
 ## Button
-* Dummy Button
 * Empty Button
+* Dummy Button
 * Air Button
 * Simple Button
 * Animated Button
