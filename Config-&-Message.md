@@ -3,8 +3,8 @@
 # The default type when loading menus from the "menu" folder
 default-menu-type: simple
 
-# The default type when loading icons from the "menu" folder
-default-icon-type: simple
+# The default type when loading buttons from the "menu" folder
+default-button-type: simple
 
 # Enable methics
 metrics: true
