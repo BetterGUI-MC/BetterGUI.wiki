@@ -23,29 +23,14 @@
   * min-args-action
   * default-args
 ## Button
-* Simple Button
-  * close-on-click
-  * command / action
 * Dummy Button
 * Empty Button
 * Air Button
-  * close-on-click
-  * command / action
+* Simple Button
 * Animated Button
-  * child
-  * update
-  * async
 * List Button
-  * child
-  * keep-current-index
 * Predicate Button
-  * button
-  * fallback
-  * view-requirement
-  * click-requirement
-  * check-only-on-creation
 * Template Button
-  * template
 ## [Action](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action)
 * [Back Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#back)
 * [Close Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Action#close)
