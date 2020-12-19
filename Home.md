@@ -1,4 +1,4 @@
 # Info
 * This contains all information of all features of this plugin
 
-**Look at the sidebar for more information**
+**For the best experience, please read in order (top-down) of the sidebar**
