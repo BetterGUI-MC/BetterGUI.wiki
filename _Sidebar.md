@@ -4,9 +4,9 @@
 * [Config & Message](https://github.com/BetterGUI-MC/BetterGUI/wiki/Config-&-Message)
 * [FAQs](https://github.com/BetterGUI-MC/BetterGUI/wiki/FAQs)
 # Maker & Creator
-## Menu
-* Simple Menu
-* Args Menu
+## [Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Menu)
+* [Simple Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Menu#simple-menu)
+* [Args Menu](https://github.com/BetterGUI-MC/BetterGUI/wiki/Menu#args-menu)
 ## [Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button)
 * [Empty Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#empty-button)
 * [Dummy Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#dummy-button)
