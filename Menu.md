@@ -2,13 +2,13 @@
 * Menus are what BetterGUI is for. It's the thing displayed to the player.
 * There are many types of Menu. A developer can also make his own menu and register to the plugin.
 * Generally, a menu contains 2 sections: `menu-settings` and [`Button`](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button)
-* You can set the type of menu by setting the `type` value in the `menu-settings` section
+* You can set the type of menu by setting the `menu-type` value in the `menu-settings` section
 # Type of Menus
 ## Simple Menu
 * **The format**
 ```yaml
 menu-settings:
-  type: simple # You don't need to set this type. It's the default value
+  menu-type: simple # You don't need to set this type. It's the default value
 
   # The actions when the player opens the menu
   open-action:
@@ -85,7 +85,7 @@ button2:
 * **The format**
 ```yaml
 menu-settings:
-  type: args
+  menu-type: args
   min-args: <number>
   args:
   - arg1
@@ -113,7 +113,7 @@ button2:
 ```yaml
 # Replace <menu-name> with your menu name
 menu-settings:
-  type: args
+  menu-type: args
 
   # The minimum number of arguments is 2
   min-args: 2
