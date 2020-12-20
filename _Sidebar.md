@@ -4,7 +4,6 @@
 * [Config & Message](https://github.com/BetterGUI-MC/BetterGUI/wiki/Config-&-Message)
 * [FAQs](https://github.com/BetterGUI-MC/BetterGUI/wiki/FAQs)
 # Maker & Creator
-## Overview
 ## Menu
 * Simple Menu
 * Args Menu
