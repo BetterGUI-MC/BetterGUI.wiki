@@ -7,21 +7,7 @@
 ## Overview
 ## Menu
 * Simple Menu
-  * open-action
-  * close-action
-  * inventory-type / inventory
-  * rows
-  * auto-refresh / ticks
-  * view-requirement
-  * close-requirement
-  * permission
-  * command
-  * name / title
 * Args Menu
-  * min-args
-  * args
-  * min-args-action
-  * default-args
 ## [Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button)
 * [Empty Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#empty-button)
 * [Dummy Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#dummy-button)
