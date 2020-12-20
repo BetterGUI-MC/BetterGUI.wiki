@@ -25,6 +25,7 @@ menu-settings:
   ...
 
   # The type of the display inventory
+  # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html
   inventory-type: <inventory-type>
   #inventory: <inventory-type>
 
