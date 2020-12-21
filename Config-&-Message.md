@@ -18,6 +18,9 @@ replace-all-variables-each-check: true
 # Force the inventory to be updated every refresh time
 forced-update-inventory: false
 
+# Use the legacy button that supports the old settings
+use-legacy-button: true
+
 # Command Override
 alternative-command-manager:
   enable: false
