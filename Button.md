@@ -92,6 +92,8 @@ button-name:
   type: animated # aliases: animate, anim
   update: <ticks>
   async: <true/false>
+  shift: <number>
+  reverse: <true/false>
   child:
     button1:
       <button-settings>
@@ -103,7 +105,11 @@ button-name:
 ```
 * This is a dynamic button.
 * This will iterate through all the `child` buttons on every `update` ticks
-* You can also set the `async` value to make the `update` task asynchronously
+* You can set the `async` value to make the `update` task asynchronously
+* You can set the `shift` value to determine the start frame of the button
+  * If you set a positive value (call `n`), the `n`-th frame will be the start frame
+  * If you set a negative value (call `n`), the `n`-th frame from the bottom will be the start frame 
+* You can set the `reverse` value to flip the child frames, so the frames will go bottom-up
 * Example:
 ```yaml
 animated-icon:
