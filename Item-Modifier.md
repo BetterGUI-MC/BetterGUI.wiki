@@ -154,3 +154,10 @@ skull-owner: <skull-owner>
 * This modifier will set the `<skull>` of the item
 * `<skull>` accepts a player name, an UUID (unique id), an Base64 value, or a `texture.minecraft.net` URL
 * An example for this can be found in the example menu: [Here](https://github.com/BetterGUI-MC/BetterGUI/blob/17209a29e6b9948fd15991916a25a42763a68c6a/src/main/resources/menu/example.yml#L367-L370)
+## NBT
+* **The format**
+```yaml
+nbt: <nbt>
+nbt-data: <nbt>
+```
+* This modifier will apply the `<nbt>` to the item
