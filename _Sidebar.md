@@ -49,6 +49,7 @@
 * [Item Flag](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#item-flag)
 * [Potion Effect](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#potion-effect)
 * [Skull](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#skull)
+* [NBT](https://github.com/BetterGUI-MC/BetterGUI/wiki/Item-Modifier#nbt)
 ## [Variable](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variable)
 * [Built-in Variables](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variable#built-in-variables)
 * [Menu Variable](https://github.com/BetterGUI-MC/BetterGUI/wiki/Variable#menu-variables)
