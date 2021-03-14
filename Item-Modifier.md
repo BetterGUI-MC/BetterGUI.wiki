@@ -161,4 +161,7 @@ nbt: <nbt>
 nbt-data: <nbt>
 ```
 * This modifier will apply the `<nbt>` to the item
-* Example: `nbt: '{display: {color: 8910400}}'`
+* Example: 
+```yaml
+nbt: '{display: {color: 8910400}}'
+```
