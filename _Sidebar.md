@@ -11,6 +11,7 @@
 * [Empty Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#empty-button)
 * [Dummy Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#dummy-button)
 * [Air Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#air-button)
+* [Null Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#null-button)
 * [Simple Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#simple-button)
 * [Animated Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#animated-button)
 * [Predicate Button](https://github.com/BetterGUI-MC/BetterGUI/wiki/Button#predicate-button)
