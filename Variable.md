@@ -9,10 +9,12 @@
 * `{online}` returns the number of online players
 * `{max_players}` returns the max capacity of players in the server
 * `{world}` returns the current world of the player
+* `{world_env}` returns the environment of the current world of the player
 * `{x}` returns the current X position of the player
 * `{y}` returns the current Y position of the player
 * `{z}` returns the current Z position of the player
 * `{bed_world}` returns the current world of the player's bed
+* `{bed_world_env}` returns the environment of the current world of the player's bed
 * `{bed_x}` returns the current X position of the player's bed
 * `{bed_y}` returns the current Y position of the player's bed
 * `{bed_z}` returns the current Z position of the player's bed
