@@ -1,6 +1,7 @@
 # Basic
 * [Tutorial](https://github.com/BetterGUI-MC/BetterGUI/wiki/Basic-tutorial)
 * [Command & Permission](https://github.com/BetterGUI-MC/BetterGUI/wiki/Command-&-Permission)
+* [Addon Downloader](https://github.com/BetterGUI-MC/BetterGUI/wiki/Addon-Downloader)
 * [Config & Message](https://github.com/BetterGUI-MC/BetterGUI/wiki/Config-&-Message)
 * [FAQs](https://github.com/BetterGUI-MC/BetterGUI/wiki/FAQs)
 # Maker & Creator
