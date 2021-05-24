@@ -16,3 +16,6 @@ _A: Join [my Discord server](https://discord.gg/9m4GdFD). I'm there to help you_
 
 **Q: How to use X?** <br>
 _A: Read the wiki_
+
+**Q: Why don't you add support for other head plugins? Like HeadDatabase, EpicHeads, HeadsPlus, etc** <br>
+_A: I know you want to easily setup your heads in BetterGUI with their IDs instead of UUIDs, Texture URLs, or Names. However, these head plugins limit their API to just get their items from their databases instead of modifying existing heads. It's annoying to do a workaround to apply your settings to their given heads. Moreover, Some head plugins are premium, so I don't buy them and therefore don't have their plugins to test their functions. Finally, it just doesn't make any sense._
