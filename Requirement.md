@@ -50,5 +50,5 @@ permission:
 ...
 ```
 * This requirement will check if the player has the `<permission>`
-* You can add `!` before `<permission>` to indicate that the plugin should check if the player doesn't have the `<permission>`
+* You can add `-` before `<permission>` to indicate that the plugin should check if the player doesn't have the `<permission>`
 * An example for this can be found in the example menu: [Here](https://github.com/BetterGUI-MC/BetterGUI/blob/17209a29e6b9948fd15991916a25a42763a68c6a/src/main/resources/menu/example.yml#L150)
