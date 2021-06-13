@@ -198,7 +198,7 @@ button-name:
 ```
 * This button will show the `button` if only the player meets the `view-requirement`, Otherwise the `fallback` button will be shown.
 * You can set the `click-requirement` value if you want the plugin to check requirements when the player clicks the button.
-* You can set the `check-only-on-creation` value to make the button on check `view-requirement` when the player opens the menu.
+* You can set the `check-only-on-creation` value to make the button only check `view-requirement` when the player opens the menu.
 * Example:
   * https://github.com/BetterGUI-MC/BetterGUI/blob/42cf770e3e8bcb2dd6ca8e8b7264cca2c8bffb0d/src/main/resources/menu/example.yml#L143-L160
   * https://github.com/BetterGUI-MC/BetterGUI/blob/42cf770e3e8bcb2dd6ca8e8b7264cca2c8bffb0d/src/main/resources/menu/example.yml#L296-L307
