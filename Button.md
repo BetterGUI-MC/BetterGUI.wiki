@@ -254,6 +254,10 @@ list-icon:
 button-name:
   type: template
   template: <name> # The name from template-buttons.yml
+  variable:
+    <variable1>: <value1>
+    <variable2>: <value2>
+    ...
   <button-settings>
 ```
 * This button reduces the time you make the same button for every slots by setting it in a single template button in `template-buttons.yml`
@@ -300,4 +304,41 @@ test:
   - "This is a 2 line"
   - "This is a 3 line"
   - "This is a 4 line"
+```
+* You can use the `variable` option and set the variables for the template button. That will help you to create many buttons with different attributes from one single template button.
+```yaml
+# This will create 4 buttons with different XP amount. These buttons give XP to the player
+test-xp-100:
+  type: template
+  template: test-xp
+  variable:
+    xp: 100
+
+test-xp-200:
+  type: template
+  slot: 12
+  template: test-xp
+  variable:
+    xp: 200
+
+test-xp-300:
+  type: template
+  template: test-xp
+  variable:
+    xp: 300
+
+test-xp-400:
+  type: template
+  template: test-xp
+  variable:
+    xp: 400
+
+# template-buttons.yml
+test-xp:
+  id: paper
+  name: "&eGive &f{xp} XP"
+  lore:
+  - ""
+  - "&fThis is a test template button"
+  command: "console: xp {xp} {player}"
 ```
