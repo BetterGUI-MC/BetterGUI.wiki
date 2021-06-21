@@ -341,4 +341,6 @@ test-xp:
   - ""
   - "&fThis is a test template button"
   command: "console: xp {xp} {player}"
+
+# Notice that the template button has {xp} in it. It will be replaced with the value from the variables of the button using this template button
 ```
