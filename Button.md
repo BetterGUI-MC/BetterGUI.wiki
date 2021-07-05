@@ -260,7 +260,9 @@ button-name:
     ...
   <button-settings>
 ```
-* This button reduces the time you make the same button for every slots by setting it in a single template button in `template-buttons.yml`
+* This button reduces the time you make the same button for every slots by setting it in a single template button in the `template` folder
+  * The `template` folder is basically a folder containing `yml` files defining common buttons to use in all menus
+  * You can get the registered template buttons by using the command `gettemplatebuttons`
 * For example, You can reduce the time you set these buttons with this button
 ```yaml
 # Not using template-buttons.yml
@@ -295,7 +297,7 @@ button2:
   template: test # The name from template-buttons.yml
   command: "tell: &cYou clicked this again"
 
-# template-buttons.yml
+# Template File
 test:
   id: stone
   name: "&cThis is button"
@@ -333,7 +335,7 @@ test-xp-400:
   variable:
     xp: 400
 
-# template-buttons.yml
+# Template File
 test-xp:
   id: paper
   name: "&eGive &f{xp} XP"
@@ -344,3 +346,6 @@ test-xp:
 
 # Notice that the template button has {xp} in it. It will be replaced with the value from the variables of the button using this template button
 ```
+* Example:
+  * Menu: https://github.com/BetterGUI-MC/BetterGUI/blob/50adf60cb54992d7b5fd97bb0ec2515d3526adc4/src/main/resources/menu/example.yml#L392-L439
+  * Templates: https://github.com/BetterGUI-MC/BetterGUI/blob/master/src/main/resources/template/example-template.yml
