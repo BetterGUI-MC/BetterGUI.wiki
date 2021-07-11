@@ -39,4 +39,4 @@
 * You can use placeholders from PlaceholderAPI in your text.
 * You can also use variables from BetterGUI to other plugins via PlaceholderAPI
 * The format for this is `%bettergui_<variable>%` (`<variable>` is a variable without the curly brackets `{}`)
-* For example, this is the placeholders to use `{player}` in other plugins: `%bettergui_player%`
+* For example, this is the placeholder to use `{player}` in other plugins: `%bettergui_player%`
