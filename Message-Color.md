@@ -6,5 +6,5 @@
 # HEX Color
 * After the 5.0 update, BetterGUI now supports HEX color (the thing with 3 Red Green Blue values) in texts and messages.
 * You can use it by using the HEX format `&#rrggbb` (`rr`, `gg` and `bb` are the value of the red, green and blue channel of the color, from `00` to `FF`)
-* For example, `&#FF0000` represents the red color. `**&#FF0000**Hello World!` will return the red `Hello World!`
+* For example, `&#FF0000` represents the red color. `&#FF0000Hello World!` will return the red `Hello World!`
 * [HEX Color](https://www.google.com/search?q=Hex+color)
