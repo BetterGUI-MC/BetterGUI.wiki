@@ -23,8 +23,14 @@ use-legacy-button: true
 
 # Command Override
 alternative-command-manager:
+  # Enable the override
   enable: false
+  # Ignore case-sensitive when checking commands
   case-insensitive: true
+  # Should we ignore the commands in ignored-commands
+  # If set to false, the plugin will do the opposite (override the commands in ignored-commands)
+  should-ignore: true
+  # The list of ignored commands
   ignored-commands:
   - warp test
 ```
